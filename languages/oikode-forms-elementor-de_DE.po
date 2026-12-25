@@ -1,0 +1,53 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: de_DE\n"
+
+msgid "Oikode Forms – Elementor"
+msgstr "Oikode Forms – Elementor"
+
+msgid "Elementor-Widgets für oikode-forms – Formulare und Einsendungs-Feedback direkt in Elementor."
+msgstr "Elementor-Widgets für oikode-forms – Formulare und Einsendungs-Feedback direkt in Elementor."
+
+msgid "Kai Naumann / Oikode"
+msgstr "Kai Naumann / Oikode"
+
+msgid "Oikode Forms – Elementor:"
+msgstr "Oikode Forms – Elementor:"
+
+msgid "This plugin requires the “Oikode Forms” plugin (oikode-forms)."
+msgstr "Dieses Plugin benötigt das Plugin „Oikode Forms“ (oikode-forms)."
+
+msgid "Oikode Form Feedback"
+msgstr "Oikode Form Feedback"
+
+msgid "Feedback"
+msgstr "Feedback"
+
+msgid "Any form (via token)"
+msgstr "Beliebiges Formular (per Token)"
+
+msgid "Restrict to form (optional)"
+msgstr "Auf Formular einschränken (optional)"
+
+msgid "Heading (optional)"
+msgstr "Überschrift (optional)"
+
+msgid "Your submission"
+msgstr "Ihre Eingaben"
+
+msgid "oikode-forms feedback: shows the submitter’s entries after a submission."
+msgstr "oikode-forms Feedback: zeigt die Eingaben des Absenders nach einer Einsendung."
+
+msgid "Oikode Form"
+msgstr "Oikode Form"
+
+msgid "Form"
+msgstr "Formular"
+
+msgid "— select —"
+msgstr "— wählen —"
+
+msgid "oikode-forms: select a form in the widget settings."
+msgstr "oikode-forms: Bitte ein Formular in den Widget-Einstellungen wählen."

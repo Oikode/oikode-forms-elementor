@@ -1,0 +1,83 @@
+# Copyright (C) 2026 Kai Naumann / Oikode
+# This file is distributed under the GPL v3 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Oikode Forms – Elementor 0.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/oikode-forms-elementor\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-25T17:25:42+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: oikode-forms-elementor\n"
+
+#. Plugin Name of the plugin
+#: oikode-forms-elementor.php
+msgid "Oikode Forms – Elementor"
+msgstr ""
+
+#. Description of the plugin
+#: oikode-forms-elementor.php
+msgid "Elementor-Widgets für oikode-forms – Formulare und Einsendungs-Feedback direkt in Elementor."
+msgstr ""
+
+#. Author of the plugin
+#: oikode-forms-elementor.php
+msgid "Kai Naumann / Oikode"
+msgstr ""
+
+#: includes/class-okfe-plugin.php:91
+msgid "Oikode Forms – Elementor:"
+msgstr ""
+
+#: includes/class-okfe-plugin.php:92
+msgid "This plugin requires the “Oikode Forms” plugin (oikode-forms)."
+msgstr ""
+
+#: includes/widgets/class-okfe-feedback-widget.php:23
+msgid "Oikode Form Feedback"
+msgstr ""
+
+#: includes/widgets/class-okfe-feedback-widget.php:40
+msgid "Feedback"
+msgstr ""
+
+#: includes/widgets/class-okfe-feedback-widget.php:43
+msgid "Any form (via token)"
+msgstr ""
+
+#: includes/widgets/class-okfe-feedback-widget.php:49
+msgid "Restrict to form (optional)"
+msgstr ""
+
+#: includes/widgets/class-okfe-feedback-widget.php:56
+msgid "Heading (optional)"
+msgstr ""
+
+#: includes/widgets/class-okfe-feedback-widget.php:58
+msgid "Your submission"
+msgstr ""
+
+#: includes/widgets/class-okfe-feedback-widget.php:70
+msgid "oikode-forms feedback: shows the submitter’s entries after a submission."
+msgstr ""
+
+#: includes/widgets/class-okfe-form-widget.php:22
+msgid "Oikode Form"
+msgstr ""
+
+#: includes/widgets/class-okfe-form-widget.php:39
+#: includes/widgets/class-okfe-form-widget.php:48
+msgid "Form"
+msgstr ""
+
+#: includes/widgets/class-okfe-form-widget.php:42
+msgid "— select —"
+msgstr ""
+
+#: includes/widgets/class-okfe-form-widget.php:61
+msgid "oikode-forms: select a form in the widget settings."
+msgstr ""
