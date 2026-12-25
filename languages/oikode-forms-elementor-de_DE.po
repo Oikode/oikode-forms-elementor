@@ -1,53 +1,81 @@
 msgid ""
 msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-25T17:45:37+00:00\n"
+"PO-Revision-Date: 2026-12-25T17:45:37+00:00\n"
 "Language: de_DE\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+#. Plugin Name of the plugin
+#: oikode-forms-elementor.php
 msgid "Oikode Forms – Elementor"
 msgstr "Oikode Forms – Elementor"
 
+#. Description of the plugin
+#: oikode-forms-elementor.php
 msgid "Elementor-Widgets für oikode-forms – Formulare und Einsendungs-Feedback direkt in Elementor."
 msgstr "Elementor-Widgets für oikode-forms – Formulare und Einsendungs-Feedback direkt in Elementor."
 
+#. Author of the plugin
+#: oikode-forms-elementor.php
 msgid "Kai Naumann / Oikode"
 msgstr "Kai Naumann / Oikode"
 
+#: includes/class-okfe-plugin.php:91
 msgid "Oikode Forms – Elementor:"
 msgstr "Oikode Forms – Elementor:"
 
+#: includes/class-okfe-plugin.php:92
 msgid "This plugin requires the “Oikode Forms” plugin (oikode-forms)."
 msgstr "Dieses Plugin benötigt das Plugin „Oikode Forms“ (oikode-forms)."
 
+#: includes/widgets/class-okfe-feedback-widget.php:23
 msgid "Oikode Form Feedback"
 msgstr "Oikode Form Feedback"
 
+#: includes/widgets/class-okfe-feedback-widget.php:40
 msgid "Feedback"
 msgstr "Feedback"
 
+#: includes/widgets/class-okfe-feedback-widget.php:43
 msgid "Any form (via token)"
 msgstr "Beliebiges Formular (per Token)"
 
+#: includes/widgets/class-okfe-feedback-widget.php:49
 msgid "Restrict to form (optional)"
 msgstr "Auf Formular einschränken (optional)"
 
+#: includes/widgets/class-okfe-feedback-widget.php:56
 msgid "Heading (optional)"
 msgstr "Überschrift (optional)"
 
+#: includes/widgets/class-okfe-feedback-widget.php:58
 msgid "Your submission"
 msgstr "Ihre Eingaben"
 
+#: includes/widgets/class-okfe-feedback-widget.php:70
 msgid "oikode-forms feedback: shows the submitter’s entries after a submission."
 msgstr "oikode-forms Feedback: zeigt die Eingaben des Absenders nach einer Einsendung."
 
+#: includes/widgets/class-okfe-form-widget.php:22
 msgid "Oikode Form"
 msgstr "Oikode Form"
 
+#: includes/widgets/class-okfe-form-widget.php:39
+#: includes/widgets/class-okfe-form-widget.php:48
 msgid "Form"
 msgstr "Formular"
 
+#: includes/widgets/class-okfe-form-widget.php:42
 msgid "— select —"
 msgstr "— wählen —"
 
+#: includes/widgets/class-okfe-form-widget.php:61
 msgid "oikode-forms: select a form in the widget settings."
 msgstr "oikode-forms: Bitte ein Formular in den Widget-Einstellungen wählen."
