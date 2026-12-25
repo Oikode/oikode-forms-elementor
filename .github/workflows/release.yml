@@ -1,0 +1,32 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Create ZIP
+        run: |
+          mkdir -p release/oikode-forms-elementor
+          cp -r includes languages *.php *.txt *.md release/oikode-forms-elementor/ 2>/dev/null || true
+          cd release
+          zip -r oikode-forms-elementor.zip oikode-forms-elementor
+
+      - name: Create Release
+        uses: softprops/action-gh-release@v1
+        with:
+          files: release/oikode-forms-elementor.zip
+          generate_release_notes: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
