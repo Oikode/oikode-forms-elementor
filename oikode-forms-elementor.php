@@ -2,10 +2,10 @@
 /**
  * Plugin Name:       Oikode Forms – Elementor
  * Description:       Elementor-Widgets für oikode-forms – Formulare und Einsendungs-Feedback direkt in Elementor.
- * Version:           0.1.1
+ * Version:           0.1.2
  * Requires at least: 6.4
  * Requires PHP:      8.1
- * Requires Plugins:  elementor
+ * Requires Plugins:  elementor, oikode-forms
  * Author:            Kai Naumann / Oikode
  * License:           GPL v3 or later
  * Text Domain:       oikode-forms-elementor
@@ -20,7 +20,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'OKFE_VERSION', '0.1.1' );
+define( 'OKFE_VERSION', '0.1.2' );
 define( 'OKFE_FILE', __FILE__ );
 define( 'OKFE_DIR', plugin_dir_path( __FILE__ ) );
 define( 'OKFE_URL', plugin_dir_url( __FILE__ ) );
